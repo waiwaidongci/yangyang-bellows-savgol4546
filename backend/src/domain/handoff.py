@@ -18,6 +18,11 @@ def _segments(records):
                    "observed_drop_pa": round(start["smoothed_pressure_pa"] - end["smoothed_pressure_pa"], 6)}
 
 
+def segments(records):
+    """Public entry point: consecutive suspicious segments."""
+    return list(_segments(records))
+
+
 def plan(records, capacity):
     segments = sorted(_segments(records), key=lambda row: (-row["observed_drop_pa"], row["trace"], row["start_s"]))
     first_by_instrument = {}

@@ -53,6 +53,37 @@ curl --fail http://127.0.0.1:18301/api/auth/login \
 
 样本含 18 段独立序列、每段 10 秒。把任一秒重复、删除中间一秒、把两个台架写进同一轨迹，应拒绝计算。可对照纯二次曲线检验滤波器和导数，并确认单个阈值跳点不会占用一台复测名额。
 
+## 晚到标定与复测派单
+
+主探头在一段班次里会线性漂移。晚到的标定记录给出该台架主探头的漂移斜率区间 `slope_low … slope_high`（Pa/s）；同台架同班共用一个斜率，各曲线以自己首秒为无偏锚点：
+
+```
+corrected(s) = pressure(s) - slope × (s - 该曲线首秒)
+```
+
+平滑与放行门槛不变（Savitzky–Golay 二次、`reference_rmse_ratio ≤ 0.85`）。标定只给出区间，因此区间每个台架的每个端点都算一种**校正**，全部按真实可能性处理：
+
+- 每种校正都必须过原放行门槛；
+- 每种校正下该琴最严重的区段都必须落在同一曲线上，并与原区段**连续重合至少两秒**；
+- 在剩余名额内，每种校正的排序里该琴都必须入选。
+
+三条全过才派新单。派单区段取「实测总下降最大」的那次校正的最严重区段，回读保留每种校正的比值、区段与重合秒数作为判定依据。
+
+| 端点 | 角色 | 说明 |
+|---|---|---|
+| `POST /api/retest-shifts` | analyst | 建班次，给定 `name` 与 `capacity`（0–500） |
+| `GET /api/retest-shifts` / `/{id}` | 任意登录用户 | 班次列表 / 详情（已用名额、余量、标定记录、订单） |
+| `POST /api/retest-shifts/{id}/orders` | analyst | 按当前标定派出新批次；是否新单只看原区段与判定依据 |
+| `POST /api/retest-shifts/{id}/calibrations` | analyst | 标定补录；按 `calibration_id` 幂等，随后撤回未接旧单并按剩余名额重排 |
+| `GET /api/retest-shifts/{id}/calibrations` | 任意登录用户 | 按确认先后回读标定记录 |
+| `POST /api/retest-shifts/orders/{order_id}/accept` | analyst | 接单；已接单冻结原区段并占用当班名额，重复接单幂等 |
+| `GET /api/retest-shifts/orders/{order_id}` | 任意登录用户 | 回读单条订单的原区段、判定依据与事件 |
+| `GET /api/retest-shifts/{id}/orders` / `/events` | 任意登录用户 | 订单清单 / 确认事件流 |
+
+标定补录与接单都在班次行锁内串行化，并按确认先后取号 `confirmed_seq`：先确认者先生效，后确认者看到前者的结果。已接单保留原区段并占用名额，不再重排；晚到标定若使旧单不成立，所有未接旧单一律撤回，再按剩余名额重排。被撤回（且从未接单）的琴在后续收窄标定补录时会重新进入候选池。回读任意旧单都能查到原区段 `original_segment` 与判定依据 `basis`（各校正的斜率、比值、区段与重合秒数）。
+
+内置班次演练：`cd backend && python -m scripts.drift_incident` 写出 `backend/reports/drift-retest-readback.json` 与 `.md`；`python -m scripts.seed_drift_shift` 把同一案例装载进 PostgreSQL（`SEED_DEMO=true` 启动时自动装载）。纯逻辑在 `backend/src/domain/calibration.py`，表结构见 `backend/migrations/002_drift_retest.sql`。
+
 ## 观测与算法
 
 每行均需提供批次内唯一的 `id`。范围、参数默认值和错误由 `/api/workflow` 与 API 共同约束。

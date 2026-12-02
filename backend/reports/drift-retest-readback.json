@@ -1,0 +1,5076 @@
+{
+  "meta": {
+    "case": "bellows-drift-shift-20261202",
+    "seed": 20891,
+    "capacity": 5,
+    "threshold": 0.85,
+    "overlap_seconds": 2,
+    "drift": {
+      "quiet_a": -0.3,
+      "quiet_b": 0.22
+    },
+    "timeline": [
+      {
+        "at": "2026-12-02T08:30+08:00",
+        "event": "analyst 导入自有批次，按无标定基线派出复测单"
+      },
+      {
+        "at": "2026-12-02T08:40+08:00",
+        "event": "一名复测员接单（订单保留原区段，占用当班名额）"
+      },
+      {
+        "at": "2026-12-02T09:10+08:00",
+        "event": "晚到标定记录 CAL-LATE-A1/B1 补录：B 台架区间过宽，未接旧单撤回"
+      },
+      {
+        "at": "2026-12-02T09:20+08:00",
+        "event": "补录 CAL-LATE-B2 收窄 B 台架区间，按剩余名额重排"
+      }
+    ]
+  },
+  "dataset_rows": [
+    {
+      "id": "pressure-01-00",
+      "bench": "quiet_a",
+      "instrument": "ACC-01",
+      "trace": "trace-01",
+      "second": 0,
+      "pressure_pa": 594.201,
+      "reference_pa": 592.085
+    },
+    {
+      "id": "pressure-01-01",
+      "bench": "quiet_a",
+      "instrument": "ACC-01",
+      "trace": "trace-01",
+      "second": 1,
+      "pressure_pa": 583.051,
+      "reference_pa": 585.387
+    },
+    {
+      "id": "pressure-01-02",
+      "bench": "quiet_a",
+      "instrument": "ACC-01",
+      "trace": "trace-01",
+      "second": 2,
+      "pressure_pa": 579.979,
+      "reference_pa": 578.424
+    },
+    {
+      "id": "pressure-01-03",
+      "bench": "quiet_a",
+      "instrument": "ACC-01",
+      "trace": "trace-01",
+      "second": 3,
+      "pressure_pa": 568.269,
+      "reference_pa": 571.509
+    },
+    {
+      "id": "pressure-01-04",
+      "bench": "quiet_a",
+      "instrument": "ACC-01",
+      "trace": "trace-01",
+      "second": 4,
+      "pressure_pa": 564.731,
+      "reference_pa": 564.273
+    },
+    {
+      "id": "pressure-01-05",
+      "bench": "quiet_a",
+      "instrument": "ACC-01",
+      "trace": "trace-01",
+      "second": 5,
+      "pressure_pa": 553.524,
+      "reference_pa": 557.132
+    },
+    {
+      "id": "pressure-01-06",
+      "bench": "quiet_a",
+      "instrument": "ACC-01",
+      "trace": "trace-01",
+      "second": 6,
+      "pressure_pa": 549.339,
+      "reference_pa": 549.452
+    },
+    {
+      "id": "pressure-01-07",
+      "bench": "quiet_a",
+      "instrument": "ACC-01",
+      "trace": "trace-01",
+      "second": 7,
+      "pressure_pa": 537.696,
+      "reference_pa": 542.071
+    },
+    {
+      "id": "pressure-01-08",
+      "bench": "quiet_a",
+      "instrument": "ACC-01",
+      "trace": "trace-01",
+      "second": 8,
+      "pressure_pa": 532.869,
+      "reference_pa": 534.566
+    },
+    {
+      "id": "pressure-01-09",
+      "bench": "quiet_a",
+      "instrument": "ACC-01",
+      "trace": "trace-01",
+      "second": 9,
+      "pressure_pa": 522.332,
+      "reference_pa": 527.043
+    },
+    {
+      "id": "pressure-02-00",
+      "bench": "quiet_b",
+      "instrument": "ACC-01",
+      "trace": "trace-02",
+      "second": 0,
+      "pressure_pa": 762.49,
+      "reference_pa": 763.715
+    },
+    {
+      "id": "pressure-02-01",
+      "bench": "quiet_b",
+      "instrument": "ACC-01",
+      "trace": "trace-02",
+      "second": 1,
+      "pressure_pa": 764.802,
+      "reference_pa": 762.914
+    },
+    {
+      "id": "pressure-02-02",
+      "bench": "quiet_b",
+      "instrument": "ACC-01",
+      "trace": "trace-02",
+      "second": 2,
+      "pressure_pa": 760.099,
+      "reference_pa": 761.607
+    },
+    {
+      "id": "pressure-02-03",
+      "bench": "quiet_b",
+      "instrument": "ACC-01",
+      "trace": "trace-02",
+      "second": 3,
+      "pressure_pa": 763.345,
+      "reference_pa": 760.379
+    },
+    {
+      "id": "pressure-02-04",
+      "bench": "quiet_b",
+      "instrument": "ACC-01",
+      "trace": "trace-02",
+      "second": 4,
+      "pressure_pa": 758.247,
+      "reference_pa": 759.006
+    },
+    {
+      "id": "pressure-02-05",
+      "bench": "quiet_b",
+      "instrument": "ACC-01",
+      "trace": "trace-02",
+      "second": 5,
+      "pressure_pa": 761.243,
+      "reference_pa": 757.547
+    },
+    {
+      "id": "pressure-02-06",
+      "bench": "quiet_b",
+      "instrument": "ACC-01",
+      "trace": "trace-02",
+      "second": 6,
+      "pressure_pa": 755.435,
+      "reference_pa": 756.09
+    },
+    {
+      "id": "pressure-02-07",
+      "bench": "quiet_b",
+      "instrument": "ACC-01",
+      "trace": "trace-02",
+      "second": 7,
+      "pressure_pa": 757.815,
+      "reference_pa": 754.183
+    },
+    {
+      "id": "pressure-02-08",
+      "bench": "quiet_b",
+      "instrument": "ACC-01",
+      "trace": "trace-02",
+      "second": 8,
+      "pressure_pa": 752.148,
+      "reference_pa": 752.452
+    },
+    {
+      "id": "pressure-02-09",
+      "bench": "quiet_b",
+      "instrument": "ACC-01",
+      "trace": "trace-02",
+      "second": 9,
+      "pressure_pa": 754.209,
+      "reference_pa": 750.489
+    },
+    {
+      "id": "pressure-03-00",
+      "bench": "quiet_a",
+      "instrument": "ACC-02",
+      "trace": "trace-03",
+      "second": 0,
+      "pressure_pa": 598.141,
+      "reference_pa": 600.283
+    },
+    {
+      "id": "pressure-03-01",
+      "bench": "quiet_a",
+      "instrument": "ACC-02",
+      "trace": "trace-03",
+      "second": 1,
+      "pressure_pa": 595.106,
+      "reference_pa": 592.999
+    },
+    {
+      "id": "pressure-03-02",
+      "bench": "quiet_a",
+      "instrument": "ACC-02",
+      "trace": "trace-03",
+      "second": 2,
+      "pressure_pa": 583.718,
+      "reference_pa": 585.568
+    },
+    {
+      "id": "pressure-03-03",
+      "bench": "quiet_a",
+      "instrument": "ACC-02",
+      "trace": "trace-03",
+      "second": 3,
+      "pressure_pa": 579.04,
+      "reference_pa": 577.679
+    },
+    {
+      "id": "pressure-03-04",
+      "bench": "quiet_a",
+      "instrument": "ACC-02",
+      "trace": "trace-03",
+      "second": 4,
+      "pressure_pa": 567.199,
+      "reference_pa": 569.912
+    },
+    {
+      "id": "pressure-03-05",
+      "bench": "quiet_a",
+      "instrument": "ACC-02",
+      "trace": "trace-03",
+      "second": 5,
+      "pressure_pa": 562.792,
+      "reference_pa": 562.003
+    },
+    {
+      "id": "pressure-03-06",
+      "bench": "quiet_a",
+      "instrument": "ACC-02",
+      "trace": "trace-03",
+      "second": 6,
+      "pressure_pa": 550.555,
+      "reference_pa": 553.892
+    },
+    {
+      "id": "pressure-03-07",
+      "bench": "quiet_a",
+      "instrument": "ACC-02",
+      "trace": "trace-03",
+      "second": 7,
+      "pressure_pa": 545.718,
+      "reference_pa": 545.847
+    },
+    {
+      "id": "pressure-03-08",
+      "bench": "quiet_a",
+      "instrument": "ACC-02",
+      "trace": "trace-03",
+      "second": 8,
+      "pressure_pa": 533.157,
+      "reference_pa": 537.564
+    },
+    {
+      "id": "pressure-03-09",
+      "bench": "quiet_a",
+      "instrument": "ACC-02",
+      "trace": "trace-03",
+      "second": 9,
+      "pressure_pa": 528.945,
+      "reference_pa": 529.2
+    },
+    {
+      "id": "pressure-04-00",
+      "bench": "quiet_b",
+      "instrument": "ACC-02",
+      "trace": "trace-04",
+      "second": 0,
+      "pressure_pa": 630.485,
+      "reference_pa": 628.592
+    },
+    {
+      "id": "pressure-04-01",
+      "bench": "quiet_b",
+      "instrument": "ACC-02",
+      "trace": "trace-04",
+      "second": 1,
+      "pressure_pa": 618.675,
+      "reference_pa": 620.362
+    },
+    {
+      "id": "pressure-04-02",
+      "bench": "quiet_b",
+      "instrument": "ACC-02",
+      "trace": "trace-04",
+      "second": 2,
+      "pressure_pa": 613.89,
+      "reference_pa": 611.677
+    },
+    {
+      "id": "pressure-04-03",
+      "bench": "quiet_b",
+      "instrument": "ACC-02",
+      "trace": "trace-04",
+      "second": 3,
+      "pressure_pa": 601.609,
+      "reference_pa": 602.928
+    },
+    {
+      "id": "pressure-04-04",
+      "bench": "quiet_b",
+      "instrument": "ACC-02",
+      "trace": "trace-04",
+      "second": 4,
+      "pressure_pa": 597.233,
+      "reference_pa": 594.104
+    },
+    {
+      "id": "pressure-04-05",
+      "bench": "quiet_b",
+      "instrument": "ACC-02",
+      "trace": "trace-04",
+      "second": 5,
+      "pressure_pa": 584.052,
+      "reference_pa": 585.185
+    },
+    {
+      "id": "pressure-04-06",
+      "bench": "quiet_b",
+      "instrument": "ACC-02",
+      "trace": "trace-04",
+      "second": 6,
+      "pressure_pa": 579.102,
+      "reference_pa": 576.074
+    },
+    {
+      "id": "pressure-04-07",
+      "bench": "quiet_b",
+      "instrument": "ACC-02",
+      "trace": "trace-04",
+      "second": 7,
+      "pressure_pa": 567.204,
+      "reference_pa": 566.984
+    },
+    {
+      "id": "pressure-04-08",
+      "bench": "quiet_b",
+      "instrument": "ACC-02",
+      "trace": "trace-04",
+      "second": 8,
+      "pressure_pa": 561.752,
+      "reference_pa": 557.916
+    },
+    {
+      "id": "pressure-04-09",
+      "bench": "quiet_b",
+      "instrument": "ACC-02",
+      "trace": "trace-04",
+      "second": 9,
+      "pressure_pa": 547.526,
+      "reference_pa": 548.398
+    },
+    {
+      "id": "pressure-05-00",
+      "bench": "quiet_a",
+      "instrument": "ACC-03",
+      "trace": "trace-05",
+      "second": 0,
+      "pressure_pa": 678.395,
+      "reference_pa": 676.582
+    },
+    {
+      "id": "pressure-05-01",
+      "bench": "quiet_a",
+      "instrument": "ACC-03",
+      "trace": "trace-05",
+      "second": 1,
+      "pressure_pa": 673.617,
+      "reference_pa": 675.592
+    },
+    {
+      "id": "pressure-05-02",
+      "bench": "quiet_a",
+      "instrument": "ACC-03",
+      "trace": "trace-05",
+      "second": 2,
+      "pressure_pa": 675.855,
+      "reference_pa": 674.437
+    },
+    {
+      "id": "pressure-05-03",
+      "bench": "quiet_a",
+      "instrument": "ACC-03",
+      "trace": "trace-05",
+      "second": 3,
+      "pressure_pa": 670.476,
+      "reference_pa": 673.234
+    },
+    {
+      "id": "pressure-05-04",
+      "bench": "quiet_a",
+      "instrument": "ACC-03",
+      "trace": "trace-05",
+      "second": 4,
+      "pressure_pa": 672.907,
+      "reference_pa": 671.815
+    },
+    {
+      "id": "pressure-05-05",
+      "bench": "quiet_a",
+      "instrument": "ACC-03",
+      "trace": "trace-05",
+      "second": 5,
+      "pressure_pa": 666.632,
+      "reference_pa": 670.277
+    },
+    {
+      "id": "pressure-05-06",
+      "bench": "quiet_a",
+      "instrument": "ACC-03",
+      "trace": "trace-05",
+      "second": 6,
+      "pressure_pa": 668.309,
+      "reference_pa": 668.513
+    },
+    {
+      "id": "pressure-05-07",
+      "bench": "quiet_a",
+      "instrument": "ACC-03",
+      "trace": "trace-05",
+      "second": 7,
+      "pressure_pa": 662.461,
+      "reference_pa": 666.909
+    },
+    {
+      "id": "pressure-05-08",
+      "bench": "quiet_a",
+      "instrument": "ACC-03",
+      "trace": "trace-05",
+      "second": 8,
+      "pressure_pa": 664.369,
+      "reference_pa": 665.053
+    },
+    {
+      "id": "pressure-05-09",
+      "bench": "quiet_a",
+      "instrument": "ACC-03",
+      "trace": "trace-05",
+      "second": 9,
+      "pressure_pa": 658.636,
+      "reference_pa": 663.161
+    },
+    {
+      "id": "pressure-06-00",
+      "bench": "quiet_b",
+      "instrument": "ACC-03",
+      "trace": "trace-06",
+      "second": 0,
+      "pressure_pa": 658.469,
+      "reference_pa": 656.822
+    },
+    {
+      "id": "pressure-06-01",
+      "bench": "quiet_b",
+      "instrument": "ACC-03",
+      "trace": "trace-06",
+      "second": 1,
+      "pressure_pa": 647.256,
+      "reference_pa": 648.944
+    },
+    {
+      "id": "pressure-06-02",
+      "bench": "quiet_b",
+      "instrument": "ACC-03",
+      "trace": "trace-06",
+      "second": 2,
+      "pressure_pa": 643.643,
+      "reference_pa": 641.124
+    },
+    {
+      "id": "pressure-06-03",
+      "bench": "quiet_b",
+      "instrument": "ACC-03",
+      "trace": "trace-06",
+      "second": 3,
+      "pressure_pa": 632.174,
+      "reference_pa": 633.447
+    },
+    {
+      "id": "pressure-06-04",
+      "bench": "quiet_b",
+      "instrument": "ACC-03",
+      "trace": "trace-06",
+      "second": 4,
+      "pressure_pa": 628.298,
+      "reference_pa": 625.386
+    },
+    {
+      "id": "pressure-06-05",
+      "bench": "quiet_b",
+      "instrument": "ACC-03",
+      "trace": "trace-06",
+      "second": 5,
+      "pressure_pa": 616.426,
+      "reference_pa": 617.362
+    },
+    {
+      "id": "pressure-06-06",
+      "bench": "quiet_b",
+      "instrument": "ACC-03",
+      "trace": "trace-06",
+      "second": 6,
+      "pressure_pa": 611.691,
+      "reference_pa": 608.9
+    },
+    {
+      "id": "pressure-06-07",
+      "bench": "quiet_b",
+      "instrument": "ACC-03",
+      "trace": "trace-06",
+      "second": 7,
+      "pressure_pa": 600.888,
+      "reference_pa": 600.548
+    },
+    {
+      "id": "pressure-06-08",
+      "bench": "quiet_b",
+      "instrument": "ACC-03",
+      "trace": "trace-06",
+      "second": 8,
+      "pressure_pa": 594.887,
+      "reference_pa": 592.064
+    },
+    {
+      "id": "pressure-06-09",
+      "bench": "quiet_b",
+      "instrument": "ACC-03",
+      "trace": "trace-06",
+      "second": 9,
+      "pressure_pa": 583.973,
+      "reference_pa": 583.441
+    },
+    {
+      "id": "pressure-07-00",
+      "bench": "quiet_a",
+      "instrument": "ACC-04",
+      "trace": "trace-07",
+      "second": 0,
+      "pressure_pa": 637.82,
+      "reference_pa": 635.273
+    },
+    {
+      "id": "pressure-07-01",
+      "bench": "quiet_a",
+      "instrument": "ACC-04",
+      "trace": "trace-07",
+      "second": 1,
+      "pressure_pa": 626.281,
+      "reference_pa": 629.016
+    },
+    {
+      "id": "pressure-07-02",
+      "bench": "quiet_a",
+      "instrument": "ACC-04",
+      "trace": "trace-07",
+      "second": 2,
+      "pressure_pa": 623.955,
+      "reference_pa": 622.337
+    },
+    {
+      "id": "pressure-07-03",
+      "bench": "quiet_a",
+      "instrument": "ACC-04",
+      "trace": "trace-07",
+      "second": 3,
+      "pressure_pa": 613.296,
+      "reference_pa": 615.797
+    },
+    {
+      "id": "pressure-07-04",
+      "bench": "quiet_a",
+      "instrument": "ACC-04",
+      "trace": "trace-07",
+      "second": 4,
+      "pressure_pa": 609.942,
+      "reference_pa": 609.162
+    },
+    {
+      "id": "pressure-07-05",
+      "bench": "quiet_a",
+      "instrument": "ACC-04",
+      "trace": "trace-07",
+      "second": 5,
+      "pressure_pa": 599.357,
+      "reference_pa": 602.148
+    },
+    {
+      "id": "pressure-07-06",
+      "bench": "quiet_a",
+      "instrument": "ACC-04",
+      "trace": "trace-07",
+      "second": 6,
+      "pressure_pa": 595.339,
+      "reference_pa": 595.221
+    },
+    {
+      "id": "pressure-07-07",
+      "bench": "quiet_a",
+      "instrument": "ACC-04",
+      "trace": "trace-07",
+      "second": 7,
+      "pressure_pa": 583.984,
+      "reference_pa": 588.014
+    },
+    {
+      "id": "pressure-07-08",
+      "bench": "quiet_a",
+      "instrument": "ACC-04",
+      "trace": "trace-07",
+      "second": 8,
+      "pressure_pa": 580.635,
+      "reference_pa": 580.954
+    },
+    {
+      "id": "pressure-07-09",
+      "bench": "quiet_a",
+      "instrument": "ACC-04",
+      "trace": "trace-07",
+      "second": 9,
+      "pressure_pa": 569.404,
+      "reference_pa": 573.719
+    },
+    {
+      "id": "pressure-08-00",
+      "bench": "quiet_b",
+      "instrument": "ACC-04",
+      "trace": "trace-08",
+      "second": 0,
+      "pressure_pa": 712.652,
+      "reference_pa": 714.291
+    },
+    {
+      "id": "pressure-08-01",
+      "bench": "quiet_b",
+      "instrument": "ACC-04",
+      "trace": "trace-08",
+      "second": 1,
+      "pressure_pa": 715.644,
+      "reference_pa": 713.474
+    },
+    {
+      "id": "pressure-08-02",
+      "bench": "quiet_b",
+      "instrument": "ACC-04",
+      "trace": "trace-08",
+      "second": 2,
+      "pressure_pa": 711.121,
+      "reference_pa": 712.29
+    },
+    {
+      "id": "pressure-08-03",
+      "bench": "quiet_b",
+      "instrument": "ACC-04",
+      "trace": "trace-08",
+      "second": 3,
+      "pressure_pa": 713.808,
+      "reference_pa": 711.023
+    },
+    {
+      "id": "pressure-08-04",
+      "bench": "quiet_b",
+      "instrument": "ACC-04",
+      "trace": "trace-08",
+      "second": 4,
+      "pressure_pa": 708.389,
+      "reference_pa": 709.804
+    },
+    {
+      "id": "pressure-08-05",
+      "bench": "quiet_b",
+      "instrument": "ACC-04",
+      "trace": "trace-08",
+      "second": 5,
+      "pressure_pa": 710.899,
+      "reference_pa": 708.049
+    },
+    {
+      "id": "pressure-08-06",
+      "bench": "quiet_b",
+      "instrument": "ACC-04",
+      "trace": "trace-08",
+      "second": 6,
+      "pressure_pa": 706.234,
+      "reference_pa": 706.657
+    },
+    {
+      "id": "pressure-08-07",
+      "bench": "quiet_b",
+      "instrument": "ACC-04",
+      "trace": "trace-08",
+      "second": 7,
+      "pressure_pa": 708.218,
+      "reference_pa": 704.833
+    },
+    {
+      "id": "pressure-08-08",
+      "bench": "quiet_b",
+      "instrument": "ACC-04",
+      "trace": "trace-08",
+      "second": 8,
+      "pressure_pa": 702.988,
+      "reference_pa": 703.032
+    },
+    {
+      "id": "pressure-08-09",
+      "bench": "quiet_b",
+      "instrument": "ACC-04",
+      "trace": "trace-08",
+      "second": 9,
+      "pressure_pa": 705.346,
+      "reference_pa": 701.179
+    },
+    {
+      "id": "pressure-09-00",
+      "bench": "quiet_a",
+      "instrument": "ACC-05",
+      "trace": "trace-09",
+      "second": 0,
+      "pressure_pa": 770.788,
+      "reference_pa": 768.713
+    },
+    {
+      "id": "pressure-09-01",
+      "bench": "quiet_a",
+      "instrument": "ACC-05",
+      "trace": "trace-09",
+      "second": 1,
+      "pressure_pa": 758.347,
+      "reference_pa": 760.323
+    },
+    {
+      "id": "pressure-09-02",
+      "bench": "quiet_a",
+      "instrument": "ACC-05",
+      "trace": "trace-09",
+      "second": 2,
+      "pressure_pa": 752.647,
+      "reference_pa": 751.439
+    },
+    {
+      "id": "pressure-09-03",
+      "bench": "quiet_a",
+      "instrument": "ACC-05",
+      "trace": "trace-09",
+      "second": 3,
+      "pressure_pa": 739.506,
+      "reference_pa": 742.741
+    },
+    {
+      "id": "pressure-09-04",
+      "bench": "quiet_a",
+      "instrument": "ACC-05",
+      "trace": "trace-09",
+      "second": 4,
+      "pressure_pa": 733.83,
+      "reference_pa": 733.667
+    },
+    {
+      "id": "pressure-09-05",
+      "bench": "quiet_a",
+      "instrument": "ACC-05",
+      "trace": "trace-09",
+      "second": 5,
+      "pressure_pa": 720.958,
+      "reference_pa": 724.621
+    },
+    {
+      "id": "pressure-09-06",
+      "bench": "quiet_a",
+      "instrument": "ACC-05",
+      "trace": "trace-09",
+      "second": 6,
+      "pressure_pa": 715.302,
+      "reference_pa": 715.217
+    },
+    {
+      "id": "pressure-09-07",
+      "bench": "quiet_a",
+      "instrument": "ACC-05",
+      "trace": "trace-09",
+      "second": 7,
+      "pressure_pa": 702.068,
+      "reference_pa": 705.962
+    },
+    {
+      "id": "pressure-09-08",
+      "bench": "quiet_a",
+      "instrument": "ACC-05",
+      "trace": "trace-09",
+      "second": 8,
+      "pressure_pa": 696.174,
+      "reference_pa": 696.424
+    },
+    {
+      "id": "pressure-09-09",
+      "bench": "quiet_a",
+      "instrument": "ACC-05",
+      "trace": "trace-09",
+      "second": 9,
+      "pressure_pa": 682.097,
+      "reference_pa": 686.735
+    },
+    {
+      "id": "pressure-10-00",
+      "bench": "quiet_b",
+      "instrument": "ACC-05",
+      "trace": "trace-10",
+      "second": 0,
+      "pressure_pa": 597.81,
+      "reference_pa": 599.632
+    },
+    {
+      "id": "pressure-10-01",
+      "bench": "quiet_b",
+      "instrument": "ACC-05",
+      "trace": "trace-10",
+      "second": 1,
+      "pressure_pa": 594.923,
+      "reference_pa": 593.381
+    },
+    {
+      "id": "pressure-10-02",
+      "bench": "quiet_b",
+      "instrument": "ACC-05",
+      "trace": "trace-10",
+      "second": 2,
+      "pressure_pa": 585.688,
+      "reference_pa": 587.188
+    },
+    {
+      "id": "pressure-10-03",
+      "bench": "quiet_b",
+      "instrument": "ACC-05",
+      "trace": "trace-10",
+      "second": 3,
+      "pressure_pa": 583.381,
+      "reference_pa": 580.856
+    },
+    {
+      "id": "pressure-10-04",
+      "bench": "quiet_b",
+      "instrument": "ACC-05",
+      "trace": "trace-10",
+      "second": 4,
+      "pressure_pa": 573.241,
+      "reference_pa": 574.644
+    },
+    {
+      "id": "pressure-10-05",
+      "bench": "quiet_b",
+      "instrument": "ACC-05",
+      "trace": "trace-10",
+      "second": 5,
+      "pressure_pa": 570.33,
+      "reference_pa": 567.812
+    },
+    {
+      "id": "pressure-10-06",
+      "bench": "quiet_b",
+      "instrument": "ACC-05",
+      "trace": "trace-10",
+      "second": 6,
+      "pressure_pa": 560.203,
+      "reference_pa": 561.285
+    },
+    {
+      "id": "pressure-10-07",
+      "bench": "quiet_b",
+      "instrument": "ACC-05",
+      "trace": "trace-10",
+      "second": 7,
+      "pressure_pa": 558.674,
+      "reference_pa": 554.537
+    },
+    {
+      "id": "pressure-10-08",
+      "bench": "quiet_b",
+      "instrument": "ACC-05",
+      "trace": "trace-10",
+      "second": 8,
+      "pressure_pa": 547.851,
+      "reference_pa": 547.563
+    },
+    {
+      "id": "pressure-10-09",
+      "bench": "quiet_b",
+      "instrument": "ACC-05",
+      "trace": "trace-10",
+      "second": 9,
+      "pressure_pa": 543.877,
+      "reference_pa": 540.465
+    },
+    {
+      "id": "pressure-11-00",
+      "bench": "quiet_a",
+      "instrument": "ACC-06",
+      "trace": "trace-11",
+      "second": 0,
+      "pressure_pa": 749.641,
+      "reference_pa": 751.154
+    },
+    {
+      "id": "pressure-11-01",
+      "bench": "quiet_a",
+      "instrument": "ACC-06",
+      "trace": "trace-11",
+      "second": 1,
+      "pressure_pa": 752.023,
+      "reference_pa": 750.277
+    },
+    {
+      "id": "pressure-11-02",
+      "bench": "quiet_a",
+      "instrument": "ACC-06",
+      "trace": "trace-11",
+      "second": 2,
+      "pressure_pa": 746.966,
+      "reference_pa": 749.118
+    },
+    {
+      "id": "pressure-11-03",
+      "bench": "quiet_a",
+      "instrument": "ACC-06",
+      "trace": "trace-11",
+      "second": 3,
+      "pressure_pa": 749.013,
+      "reference_pa": 747.601
+    },
+    {
+      "id": "pressure-11-04",
+      "bench": "quiet_a",
+      "instrument": "ACC-06",
+      "trace": "trace-11",
+      "second": 4,
+      "pressure_pa": 742.066,
+      "reference_pa": 746.298
+    },
+    {
+      "id": "pressure-11-05",
+      "bench": "quiet_a",
+      "instrument": "ACC-06",
+      "trace": "trace-11",
+      "second": 5,
+      "pressure_pa": 745.083,
+      "reference_pa": 744.749
+    },
+    {
+      "id": "pressure-11-06",
+      "bench": "quiet_a",
+      "instrument": "ACC-06",
+      "trace": "trace-11",
+      "second": 6,
+      "pressure_pa": 740.305,
+      "reference_pa": 743.327
+    },
+    {
+      "id": "pressure-11-07",
+      "bench": "quiet_a",
+      "instrument": "ACC-06",
+      "trace": "trace-11",
+      "second": 7,
+      "pressure_pa": 740.543,
+      "reference_pa": 741.541
+    },
+    {
+      "id": "pressure-11-08",
+      "bench": "quiet_a",
+      "instrument": "ACC-06",
+      "trace": "trace-11",
+      "second": 8,
+      "pressure_pa": 735.714,
+      "reference_pa": 739.745
+    },
+    {
+      "id": "pressure-11-09",
+      "bench": "quiet_a",
+      "instrument": "ACC-06",
+      "trace": "trace-11",
+      "second": 9,
+      "pressure_pa": 736.642,
+      "reference_pa": 737.831
+    },
+    {
+      "id": "pressure-12-00",
+      "bench": "quiet_b",
+      "instrument": "ACC-06",
+      "trace": "trace-12",
+      "second": 0,
+      "pressure_pa": 551.79,
+      "reference_pa": 550.495
+    },
+    {
+      "id": "pressure-12-01",
+      "bench": "quiet_b",
+      "instrument": "ACC-06",
+      "trace": "trace-12",
+      "second": 1,
+      "pressure_pa": 540.926,
+      "reference_pa": 542.841
+    },
+    {
+      "id": "pressure-12-02",
+      "bench": "quiet_b",
+      "instrument": "ACC-06",
+      "trace": "trace-12",
+      "second": 2,
+      "pressure_pa": 537.201,
+      "reference_pa": 534.726
+    },
+    {
+      "id": "pressure-12-03",
+      "bench": "quiet_b",
+      "instrument": "ACC-06",
+      "trace": "trace-12",
+      "second": 3,
+      "pressure_pa": 525.594,
+      "reference_pa": 526.961
+    },
+    {
+      "id": "pressure-12-04",
+      "bench": "quiet_b",
+      "instrument": "ACC-06",
+      "trace": "trace-12",
+      "second": 4,
+      "pressure_pa": 521.49,
+      "reference_pa": 518.563
+    },
+    {
+      "id": "pressure-12-05",
+      "bench": "quiet_b",
+      "instrument": "ACC-06",
+      "trace": "trace-12",
+      "second": 5,
+      "pressure_pa": 509.957,
+      "reference_pa": 510.567
+    },
+    {
+      "id": "pressure-12-06",
+      "bench": "quiet_b",
+      "instrument": "ACC-06",
+      "trace": "trace-12",
+      "second": 6,
+      "pressure_pa": 505.753,
+      "reference_pa": 502.138
+    },
+    {
+      "id": "pressure-12-07",
+      "bench": "quiet_b",
+      "instrument": "ACC-06",
+      "trace": "trace-12",
+      "second": 7,
+      "pressure_pa": 493.63,
+      "reference_pa": 493.507
+    },
+    {
+      "id": "pressure-12-08",
+      "bench": "quiet_b",
+      "instrument": "ACC-06",
+      "trace": "trace-12",
+      "second": 8,
+      "pressure_pa": 488.198,
+      "reference_pa": 485.148
+    },
+    {
+      "id": "pressure-12-09",
+      "bench": "quiet_b",
+      "instrument": "ACC-06",
+      "trace": "trace-12",
+      "second": 9,
+      "pressure_pa": 476.439,
+      "reference_pa": 476.448
+    },
+    {
+      "id": "pressure-13-00",
+      "bench": "quiet_a",
+      "instrument": "ACC-07",
+      "trace": "trace-13",
+      "second": 0,
+      "pressure_pa": 607.135,
+      "reference_pa": 609.126
+    },
+    {
+      "id": "pressure-13-01",
+      "bench": "quiet_a",
+      "instrument": "ACC-07",
+      "trace": "trace-13",
+      "second": 1,
+      "pressure_pa": 604.474,
+      "reference_pa": 602.881
+    },
+    {
+      "id": "pressure-13-02",
+      "bench": "quiet_a",
+      "instrument": "ACC-07",
+      "trace": "trace-13",
+      "second": 2,
+      "pressure_pa": 593.796,
+      "reference_pa": 596.316
+    },
+    {
+      "id": "pressure-13-03",
+      "bench": "quiet_a",
+      "instrument": "ACC-07",
+      "trace": "trace-13",
+      "second": 3,
+      "pressure_pa": 590.889,
+      "reference_pa": 589.743
+    },
+    {
+      "id": "pressure-13-04",
+      "bench": "quiet_a",
+      "instrument": "ACC-07",
+      "trace": "trace-13",
+      "second": 4,
+      "pressure_pa": 579.979,
+      "reference_pa": 583.099
+    },
+    {
+      "id": "pressure-13-05",
+      "bench": "quiet_a",
+      "instrument": "ACC-07",
+      "trace": "trace-13",
+      "second": 5,
+      "pressure_pa": 576.876,
+      "reference_pa": 576.067
+    },
+    {
+      "id": "pressure-13-06",
+      "bench": "quiet_a",
+      "instrument": "ACC-07",
+      "trace": "trace-13",
+      "second": 6,
+      "pressure_pa": 565.305,
+      "reference_pa": 569.22
+    },
+    {
+      "id": "pressure-13-07",
+      "bench": "quiet_a",
+      "instrument": "ACC-07",
+      "trace": "trace-13",
+      "second": 7,
+      "pressure_pa": 561.846,
+      "reference_pa": 562.334
+    },
+    {
+      "id": "pressure-13-08",
+      "bench": "quiet_a",
+      "instrument": "ACC-07",
+      "trace": "trace-13",
+      "second": 8,
+      "pressure_pa": 550.843,
+      "reference_pa": 555.022
+    },
+    {
+      "id": "pressure-13-09",
+      "bench": "quiet_a",
+      "instrument": "ACC-07",
+      "trace": "trace-13",
+      "second": 9,
+      "pressure_pa": 546.939,
+      "reference_pa": 547.876
+    },
+    {
+      "id": "pressure-14-00",
+      "bench": "quiet_b",
+      "instrument": "ACC-07",
+      "trace": "trace-14",
+      "second": 0,
+      "pressure_pa": 759.531,
+      "reference_pa": 757.458
+    },
+    {
+      "id": "pressure-14-01",
+      "bench": "quiet_b",
+      "instrument": "ACC-07",
+      "trace": "trace-14",
+      "second": 1,
+      "pressure_pa": 754.848,
+      "reference_pa": 756.599
+    },
+    {
+      "id": "pressure-14-02",
+      "bench": "quiet_b",
+      "instrument": "ACC-07",
+      "trace": "trace-14",
+      "second": 2,
+      "pressure_pa": 757.34,
+      "reference_pa": 755.406
+    },
+    {
+      "id": "pressure-14-03",
+      "bench": "quiet_b",
+      "instrument": "ACC-07",
+      "trace": "trace-14",
+      "second": 3,
+      "pressure_pa": 752.544,
+      "reference_pa": 754.185
+    },
+    {
+      "id": "pressure-14-04",
+      "bench": "quiet_b",
+      "instrument": "ACC-07",
+      "trace": "trace-14",
+      "second": 4,
+      "pressure_pa": 755.777,
+      "reference_pa": 752.929
+    },
+    {
+      "id": "pressure-14-05",
+      "bench": "quiet_b",
+      "instrument": "ACC-07",
+      "trace": "trace-14",
+      "second": 5,
+      "pressure_pa": 750.076,
+      "reference_pa": 751.265
+    },
+    {
+      "id": "pressure-14-06",
+      "bench": "quiet_b",
+      "instrument": "ACC-07",
+      "trace": "trace-14",
+      "second": 6,
+      "pressure_pa": 752.585,
+      "reference_pa": 749.749
+    },
+    {
+      "id": "pressure-14-07",
+      "bench": "quiet_b",
+      "instrument": "ACC-07",
+      "trace": "trace-14",
+      "second": 7,
+      "pressure_pa": 747.664,
+      "reference_pa": 748.097
+    },
+    {
+      "id": "pressure-14-08",
+      "bench": "quiet_b",
+      "instrument": "ACC-07",
+      "trace": "trace-14",
+      "second": 8,
+      "pressure_pa": 749.768,
+      "reference_pa": 746.037
+    },
+    {
+      "id": "pressure-14-09",
+      "bench": "quiet_b",
+      "instrument": "ACC-07",
+      "trace": "trace-14",
+      "second": 9,
+      "pressure_pa": 744.082,
+      "reference_pa": 744.208
+    },
+    {
+      "id": "pressure-15-00",
+      "bench": "quiet_a",
+      "instrument": "ACC-08",
+      "trace": "trace-15",
+      "second": 0,
+      "pressure_pa": 686.551,
+      "reference_pa": 688.56
+    },
+    {
+      "id": "pressure-15-01",
+      "bench": "quiet_a",
+      "instrument": "ACC-08",
+      "trace": "trace-15",
+      "second": 1,
+      "pressure_pa": 682.944,
+      "reference_pa": 680.972
+    },
+    {
+      "id": "pressure-15-02",
+      "bench": "quiet_a",
+      "instrument": "ACC-08",
+      "trace": "trace-15",
+      "second": 2,
+      "pressure_pa": 671.534,
+      "reference_pa": 673.524
+    },
+    {
+      "id": "pressure-15-03",
+      "bench": "quiet_a",
+      "instrument": "ACC-08",
+      "trace": "trace-15",
+      "second": 3,
+      "pressure_pa": 666.433,
+      "reference_pa": 666.057
+    },
+    {
+      "id": "pressure-15-04",
+      "bench": "quiet_a",
+      "instrument": "ACC-08",
+      "trace": "trace-15",
+      "second": 4,
+      "pressure_pa": 655.568,
+      "reference_pa": 658.235
+    },
+    {
+      "id": "pressure-15-05",
+      "bench": "quiet_a",
+      "instrument": "ACC-08",
+      "trace": "trace-15",
+      "second": 5,
+      "pressure_pa": 650.136,
+      "reference_pa": 650.418
+    },
+    {
+      "id": "pressure-15-06",
+      "bench": "quiet_a",
+      "instrument": "ACC-08",
+      "trace": "trace-15",
+      "second": 6,
+      "pressure_pa": 638.079,
+      "reference_pa": 642.44
+    },
+    {
+      "id": "pressure-15-07",
+      "bench": "quiet_a",
+      "instrument": "ACC-08",
+      "trace": "trace-15",
+      "second": 7,
+      "pressure_pa": 634.699,
+      "reference_pa": 634.458
+    },
+    {
+      "id": "pressure-15-08",
+      "bench": "quiet_a",
+      "instrument": "ACC-08",
+      "trace": "trace-15",
+      "second": 8,
+      "pressure_pa": 622.06,
+      "reference_pa": 626.066
+    },
+    {
+      "id": "pressure-15-09",
+      "bench": "quiet_a",
+      "instrument": "ACC-08",
+      "trace": "trace-15",
+      "second": 9,
+      "pressure_pa": 617.17,
+      "reference_pa": 617.737
+    },
+    {
+      "id": "pressure-16-00",
+      "bench": "quiet_b",
+      "instrument": "ACC-08",
+      "trace": "trace-16",
+      "second": 0,
+      "pressure_pa": 646.133,
+      "reference_pa": 648.313
+    },
+    {
+      "id": "pressure-16-01",
+      "bench": "quiet_b",
+      "instrument": "ACC-08",
+      "trace": "trace-16",
+      "second": 1,
+      "pressure_pa": 643.429,
+      "reference_pa": 641.075
+    },
+    {
+      "id": "pressure-16-02",
+      "bench": "quiet_b",
+      "instrument": "ACC-08",
+      "trace": "trace-16",
+      "second": 2,
+      "pressure_pa": 632.738,
+      "reference_pa": 634.032
+    },
+    {
+      "id": "pressure-16-03",
+      "bench": "quiet_b",
+      "instrument": "ACC-08",
+      "trace": "trace-16",
+      "second": 3,
+      "pressure_pa": 628.751,
+      "reference_pa": 626.657
+    },
+    {
+      "id": "pressure-16-04",
+      "bench": "quiet_b",
+      "instrument": "ACC-08",
+      "trace": "trace-16",
+      "second": 4,
+      "pressure_pa": 618.176,
+      "reference_pa": 619.294
+    },
+    {
+      "id": "pressure-16-05",
+      "bench": "quiet_b",
+      "instrument": "ACC-08",
+      "trace": "trace-16",
+      "second": 5,
+      "pressure_pa": 614.855,
+      "reference_pa": 611.724
+    },
+    {
+      "id": "pressure-16-06",
+      "bench": "quiet_b",
+      "instrument": "ACC-08",
+      "trace": "trace-16",
+      "second": 6,
+      "pressure_pa": 603.227,
+      "reference_pa": 604.192
+    },
+    {
+      "id": "pressure-16-07",
+      "bench": "quiet_b",
+      "instrument": "ACC-08",
+      "trace": "trace-16",
+      "second": 7,
+      "pressure_pa": 599.969,
+      "reference_pa": 596.307
+    },
+    {
+      "id": "pressure-16-08",
+      "bench": "quiet_b",
+      "instrument": "ACC-08",
+      "trace": "trace-16",
+      "second": 8,
+      "pressure_pa": 588.687,
+      "reference_pa": 588.428
+    },
+    {
+      "id": "pressure-16-09",
+      "bench": "quiet_b",
+      "instrument": "ACC-08",
+      "trace": "trace-16",
+      "second": 9,
+      "pressure_pa": 584.758,
+      "reference_pa": 580.573
+    },
+    {
+      "id": "pressure-17-00",
+      "bench": "quiet_a",
+      "instrument": "ACC-09",
+      "trace": "trace-17",
+      "second": 0,
+      "pressure_pa": 623.159,
+      "reference_pa": 621.569
+    },
+    {
+      "id": "pressure-17-01",
+      "bench": "quiet_a",
+      "instrument": "ACC-09",
+      "trace": "trace-17",
+      "second": 1,
+      "pressure_pa": 618.008,
+      "reference_pa": 620.627
+    },
+    {
+      "id": "pressure-17-02",
+      "bench": "quiet_a",
+      "instrument": "ACC-09",
+      "trace": "trace-17",
+      "second": 2,
+      "pressure_pa": 620.297,
+      "reference_pa": 619.544
+    },
+    {
+      "id": "pressure-17-03",
+      "bench": "quiet_a",
+      "instrument": "ACC-09",
+      "trace": "trace-17",
+      "second": 3,
+      "pressure_pa": 616.212,
+      "reference_pa": 618.251
+    },
+    {
+      "id": "pressure-17-04",
+      "bench": "quiet_a",
+      "instrument": "ACC-09",
+      "trace": "trace-17",
+      "second": 4,
+      "pressure_pa": 616.871,
+      "reference_pa": 616.649
+    },
+    {
+      "id": "pressure-17-05",
+      "bench": "quiet_a",
+      "instrument": "ACC-09",
+      "trace": "trace-17",
+      "second": 5,
+      "pressure_pa": 611.941,
+      "reference_pa": 615.294
+    },
+    {
+      "id": "pressure-17-06",
+      "bench": "quiet_a",
+      "instrument": "ACC-09",
+      "trace": "trace-17",
+      "second": 6,
+      "pressure_pa": 613.046,
+      "reference_pa": 613.693
+    },
+    {
+      "id": "pressure-17-07",
+      "bench": "quiet_a",
+      "instrument": "ACC-09",
+      "trace": "trace-17",
+      "second": 7,
+      "pressure_pa": 608.061,
+      "reference_pa": 611.958
+    },
+    {
+      "id": "pressure-17-08",
+      "bench": "quiet_a",
+      "instrument": "ACC-09",
+      "trace": "trace-17",
+      "second": 8,
+      "pressure_pa": 610.08,
+      "reference_pa": 610.098
+    },
+    {
+      "id": "pressure-17-09",
+      "bench": "quiet_a",
+      "instrument": "ACC-09",
+      "trace": "trace-17",
+      "second": 9,
+      "pressure_pa": 603.517,
+      "reference_pa": 608.048
+    },
+    {
+      "id": "pressure-18-00",
+      "bench": "quiet_b",
+      "instrument": "ACC-09",
+      "trace": "trace-18",
+      "second": 0,
+      "pressure_pa": 656.925,
+      "reference_pa": 655.018
+    },
+    {
+      "id": "pressure-18-01",
+      "bench": "quiet_b",
+      "instrument": "ACC-09",
+      "trace": "trace-18",
+      "second": 1,
+      "pressure_pa": 644.812,
+      "reference_pa": 646.586
+    },
+    {
+      "id": "pressure-18-02",
+      "bench": "quiet_b",
+      "instrument": "ACC-09",
+      "trace": "trace-18",
+      "second": 2,
+      "pressure_pa": 640.545,
+      "reference_pa": 638.143
+    },
+    {
+      "id": "pressure-18-03",
+      "bench": "quiet_b",
+      "instrument": "ACC-09",
+      "trace": "trace-18",
+      "second": 3,
+      "pressure_pa": 628.015,
+      "reference_pa": 629.647
+    },
+    {
+      "id": "pressure-18-04",
+      "bench": "quiet_b",
+      "instrument": "ACC-09",
+      "trace": "trace-18",
+      "second": 4,
+      "pressure_pa": 623.421,
+      "reference_pa": 620.781
+    },
+    {
+      "id": "pressure-18-05",
+      "bench": "quiet_b",
+      "instrument": "ACC-09",
+      "trace": "trace-18",
+      "second": 5,
+      "pressure_pa": 610.992,
+      "reference_pa": 612.123
+    },
+    {
+      "id": "pressure-18-06",
+      "bench": "quiet_b",
+      "instrument": "ACC-09",
+      "trace": "trace-18",
+      "second": 6,
+      "pressure_pa": 606.052,
+      "reference_pa": 603.189
+    },
+    {
+      "id": "pressure-18-07",
+      "bench": "quiet_b",
+      "instrument": "ACC-09",
+      "trace": "trace-18",
+      "second": 7,
+      "pressure_pa": 594.135,
+      "reference_pa": 594.236
+    },
+    {
+      "id": "pressure-18-08",
+      "bench": "quiet_b",
+      "instrument": "ACC-09",
+      "trace": "trace-18",
+      "second": 8,
+      "pressure_pa": 588.866,
+      "reference_pa": 584.96
+    },
+    {
+      "id": "pressure-18-09",
+      "bench": "quiet_b",
+      "instrument": "ACC-09",
+      "trace": "trace-18",
+      "second": 9,
+      "pressure_pa": 576.108,
+      "reference_pa": 575.757
+    }
+  ],
+  "on_time": {
+    "capacity": 5,
+    "accepted_count": 0,
+    "slots": 5,
+    "threshold": 0.85,
+    "overlap_required": 2,
+    "slope_ranges": {},
+    "corrections": [
+      {
+        "labels": [
+          "quiet_a:flat,quiet_b:flat"
+        ],
+        "slopes": {
+          "quiet_a": 0.0,
+          "quiet_b": 0.0
+        },
+        "reference_rmse_ratio": 0.6986892,
+        "gate_passed": true
+      }
+    ],
+    "gate_ok": true,
+    "assessments": [
+      {
+        "instrument": "ACC-01",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-01",
+              "instrument": "ACC-01",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.9552,
+              "observed_drop_pa": 37.1122
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-01",
+          "instrument": "ACC-01",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 7.9552,
+          "observed_drop_pa": 37.1122
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 37.1122,
+        "max_severity_pa": 37.1122,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-02",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-03",
+              "instrument": "ACC-02",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.5158,
+              "observed_drop_pa": 43.154258
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-03",
+          "instrument": "ACC-02",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.5158,
+          "observed_drop_pa": 43.154258
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 43.154258,
+        "max_severity_pa": 43.154258,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-03",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.236,
+              "observed_drop_pa": 38.341571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-06",
+          "instrument": "ACC-03",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.236,
+          "observed_drop_pa": 38.341571
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 38.341571,
+        "max_severity_pa": 38.341571,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-04",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-07",
+              "instrument": "ACC-04",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.461,
+              "observed_drop_pa": 34.449714
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-07",
+          "instrument": "ACC-04",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 7.461,
+          "observed_drop_pa": 34.449714
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 34.449714,
+        "max_severity_pa": 34.449714,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-05",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-09",
+              "instrument": "ACC-05",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.685,
+              "observed_drop_pa": 45.476514
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-09",
+          "instrument": "ACC-05",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 9.685,
+          "observed_drop_pa": 45.476514
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 45.476514,
+        "max_severity_pa": 45.476514,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-06",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.4591,
+              "observed_drop_pa": 38.596657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-12",
+          "instrument": "ACC-06",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.4591,
+          "observed_drop_pa": 38.596657
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 38.596657,
+        "max_severity_pa": 38.596657,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-07",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-13",
+              "instrument": "ACC-07",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.4336,
+              "observed_drop_pa": 37.252371
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-13",
+          "instrument": "ACC-07",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 7.4336,
+          "observed_drop_pa": 37.252371
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 37.252371,
+        "max_severity_pa": 37.252371,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-08",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.3207,
+              "observed_drop_pa": 42.074629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-15",
+          "instrument": "ACC-08",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.3207,
+          "observed_drop_pa": 42.074629
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 42.074629,
+        "max_severity_pa": 42.074629,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-09",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.6954,
+              "observed_drop_pa": 41.261143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-18",
+          "instrument": "ACC-09",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.6954,
+          "observed_drop_pa": 41.261143
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 41.261143,
+        "max_severity_pa": 41.261143,
+        "blocked": null
+      }
+    ],
+    "selections": {
+      "quiet_a:flat,quiet_b:flat": [
+        "ACC-05",
+        "ACC-02",
+        "ACC-08",
+        "ACC-09",
+        "ACC-06"
+      ]
+    },
+    "new_orders": [
+      {
+        "instrument": "ACC-05",
+        "segment": {
+          "trace": "trace-09",
+          "instrument": "ACC-05",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 9.685,
+          "observed_drop_pa": 45.476514
+        },
+        "segment_correction": "quiet_a:flat,quiet_b:flat",
+        "severity_pa": 45.476514,
+        "original_segment": {
+          "trace": "trace-09",
+          "instrument": "ACC-05",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 9.685,
+          "observed_drop_pa": 45.476514
+        },
+        "corrections": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-09",
+              "instrument": "ACC-05",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.685,
+              "observed_drop_pa": 45.476514
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ]
+      },
+      {
+        "instrument": "ACC-02",
+        "segment": {
+          "trace": "trace-03",
+          "instrument": "ACC-02",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.5158,
+          "observed_drop_pa": 43.154258
+        },
+        "segment_correction": "quiet_a:flat,quiet_b:flat",
+        "severity_pa": 43.154258,
+        "original_segment": {
+          "trace": "trace-03",
+          "instrument": "ACC-02",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.5158,
+          "observed_drop_pa": 43.154258
+        },
+        "corrections": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-03",
+              "instrument": "ACC-02",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.5158,
+              "observed_drop_pa": 43.154258
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ]
+      },
+      {
+        "instrument": "ACC-08",
+        "segment": {
+          "trace": "trace-15",
+          "instrument": "ACC-08",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.3207,
+          "observed_drop_pa": 42.074629
+        },
+        "segment_correction": "quiet_a:flat,quiet_b:flat",
+        "severity_pa": 42.074629,
+        "original_segment": {
+          "trace": "trace-15",
+          "instrument": "ACC-08",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.3207,
+          "observed_drop_pa": 42.074629
+        },
+        "corrections": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.3207,
+              "observed_drop_pa": 42.074629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ]
+      },
+      {
+        "instrument": "ACC-09",
+        "segment": {
+          "trace": "trace-18",
+          "instrument": "ACC-09",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.6954,
+          "observed_drop_pa": 41.261143
+        },
+        "segment_correction": "quiet_a:flat,quiet_b:flat",
+        "severity_pa": 41.261143,
+        "original_segment": {
+          "trace": "trace-18",
+          "instrument": "ACC-09",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.6954,
+          "observed_drop_pa": 41.261143
+        },
+        "corrections": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.6954,
+              "observed_drop_pa": 41.261143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ]
+      },
+      {
+        "instrument": "ACC-06",
+        "segment": {
+          "trace": "trace-12",
+          "instrument": "ACC-06",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.4591,
+          "observed_drop_pa": 38.596657
+        },
+        "segment_correction": "quiet_a:flat,quiet_b:flat",
+        "severity_pa": 38.596657,
+        "original_segment": {
+          "trace": "trace-12",
+          "instrument": "ACC-06",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.4591,
+          "observed_drop_pa": 38.596657
+        },
+        "corrections": [
+          {
+            "labels": [
+              "quiet_a:flat,quiet_b:flat"
+            ],
+            "slopes": {
+              "quiet_a": 0.0,
+              "quiet_b": 0.0
+            },
+            "reference_rmse_ratio": 0.6986892,
+            "raw_reference_rmse_pa": 2.386163,
+            "smoothed_reference_rmse_pa": 1.667186,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.4591,
+              "observed_drop_pa": 38.596657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ]
+      }
+    ],
+    "blocked_gate": [],
+    "blocked_overlap": [],
+    "blocked_selection": [
+      "ACC-01",
+      "ACC-03",
+      "ACC-04",
+      "ACC-07"
+    ],
+    "missing_segment": [],
+    "deferred": [
+      "ACC-01",
+      "ACC-03",
+      "ACC-04",
+      "ACC-07"
+    ]
+  },
+  "accepted_order": {
+    "instrument": "ACC-05",
+    "segment": {
+      "trace": "trace-09",
+      "instrument": "ACC-05",
+      "bench": "quiet_a",
+      "start_s": 2,
+      "end_s": 7,
+      "peak_drop_pa_per_second": 9.685,
+      "observed_drop_pa": 45.476514
+    },
+    "segment_correction": "quiet_a:flat,quiet_b:flat",
+    "severity_pa": 45.476514,
+    "original_segment": {
+      "trace": "trace-09",
+      "instrument": "ACC-05",
+      "bench": "quiet_a",
+      "start_s": 2,
+      "end_s": 7,
+      "peak_drop_pa_per_second": 9.685,
+      "observed_drop_pa": 45.476514
+    },
+    "corrections": [
+      {
+        "labels": [
+          "quiet_a:flat,quiet_b:flat"
+        ],
+        "slopes": {
+          "quiet_a": 0.0,
+          "quiet_b": 0.0
+        },
+        "reference_rmse_ratio": 0.6986892,
+        "raw_reference_rmse_pa": 2.386163,
+        "smoothed_reference_rmse_pa": 1.667186,
+        "gate_passed": true,
+        "worst_segment": {
+          "trace": "trace-09",
+          "instrument": "ACC-05",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 9.685,
+          "observed_drop_pa": 45.476514
+        },
+        "overlap_seconds": 6,
+        "overlap_ok": true
+      }
+    ]
+  },
+  "bad_records": [
+    {
+      "calibration_id": "CAL-LATE-A1",
+      "bench": "quiet_a",
+      "slope_low": -0.45,
+      "slope_high": -0.15
+    },
+    {
+      "calibration_id": "CAL-LATE-B1",
+      "bench": "quiet_b",
+      "slope_low": 0.55,
+      "slope_high": 0.95
+    }
+  ],
+  "good_records": [
+    {
+      "calibration_id": "CAL-LATE-B2",
+      "bench": "quiet_b",
+      "slope_low": 0.1,
+      "slope_high": 0.35
+    }
+  ],
+  "bad_plan": {
+    "capacity": 5,
+    "accepted_count": 1,
+    "slots": 4,
+    "threshold": 0.85,
+    "overlap_required": 2,
+    "slope_ranges": {
+      "quiet_a": [
+        -0.45,
+        -0.15
+      ],
+      "quiet_b": [
+        0.55,
+        0.95
+      ]
+    },
+    "corrections": [
+      {
+        "labels": [
+          "quiet_a:high,quiet_b:high"
+        ],
+        "slopes": {
+          "quiet_a": -0.15,
+          "quiet_b": 0.95
+        },
+        "reference_rmse_ratio": 0.86772716,
+        "gate_passed": false
+      },
+      {
+        "labels": [
+          "quiet_a:high,quiet_b:low"
+        ],
+        "slopes": {
+          "quiet_a": -0.15,
+          "quiet_b": 0.55
+        },
+        "reference_rmse_ratio": 0.69629019,
+        "gate_passed": true
+      },
+      {
+        "labels": [
+          "quiet_a:low,quiet_b:high"
+        ],
+        "slopes": {
+          "quiet_a": -0.45,
+          "quiet_b": 0.95
+        },
+        "reference_rmse_ratio": 0.86680461,
+        "gate_passed": false
+      },
+      {
+        "labels": [
+          "quiet_a:low,quiet_b:low"
+        ],
+        "slopes": {
+          "quiet_a": -0.45,
+          "quiet_b": 0.55
+        },
+        "reference_rmse_ratio": 0.69175085,
+        "gate_passed": true
+      }
+    ],
+    "gate_ok": false,
+    "assessments": [
+      {
+        "instrument": "ACC-01",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86772716,
+            "raw_reference_rmse_pa": 3.427007,
+            "smoothed_reference_rmse_pa": 2.973707,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-01",
+              "instrument": "ACC-01",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.8052,
+              "observed_drop_pa": 36.3622
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69629019,
+            "raw_reference_rmse_pa": 2.375671,
+            "smoothed_reference_rmse_pa": 1.654157,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-01",
+              "instrument": "ACC-01",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.8052,
+              "observed_drop_pa": 36.3622
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86680461,
+            "raw_reference_rmse_pa": 3.418028,
+            "smoothed_reference_rmse_pa": 2.962763,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-01",
+              "instrument": "ACC-01",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.5052,
+              "observed_drop_pa": 34.8622
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69175085,
+            "raw_reference_rmse_pa": 2.362701,
+            "smoothed_reference_rmse_pa": 1.634401,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-01",
+              "instrument": "ACC-01",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.5052,
+              "observed_drop_pa": 34.8622
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-01",
+          "instrument": "ACC-01",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 7.9552,
+          "observed_drop_pa": 37.1122
+        },
+        "gate_set_ok": false,
+        "overlap_set_ok": true,
+        "eligible": false,
+        "severity_pa": 34.8622,
+        "max_severity_pa": 36.3622,
+        "blocked": "gate_not_met"
+      },
+      {
+        "instrument": "ACC-02",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86772716,
+            "raw_reference_rmse_pa": 3.427007,
+            "smoothed_reference_rmse_pa": 2.973707,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-04",
+              "instrument": "ACC-02",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.9902,
+              "observed_drop_pa": 46.418628
+            },
+            "overlap_seconds": 0,
+            "overlap_ok": false
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69629019,
+            "raw_reference_rmse_pa": 2.375671,
+            "smoothed_reference_rmse_pa": 1.654157,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-04",
+              "instrument": "ACC-02",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.5902,
+              "observed_drop_pa": 44.418628
+            },
+            "overlap_seconds": 0,
+            "overlap_ok": false
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86680461,
+            "raw_reference_rmse_pa": 3.418028,
+            "smoothed_reference_rmse_pa": 2.962763,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-04",
+              "instrument": "ACC-02",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.9902,
+              "observed_drop_pa": 46.418628
+            },
+            "overlap_seconds": 0,
+            "overlap_ok": false
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69175085,
+            "raw_reference_rmse_pa": 2.362701,
+            "smoothed_reference_rmse_pa": 1.634401,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-04",
+              "instrument": "ACC-02",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.5902,
+              "observed_drop_pa": 44.418628
+            },
+            "overlap_seconds": 0,
+            "overlap_ok": false
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-03",
+          "instrument": "ACC-02",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.5158,
+          "observed_drop_pa": 43.154258
+        },
+        "gate_set_ok": false,
+        "overlap_set_ok": false,
+        "eligible": false,
+        "severity_pa": 44.418628,
+        "max_severity_pa": 46.418628,
+        "blocked": "gate_not_met"
+      },
+      {
+        "instrument": "ACC-03",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86772716,
+            "raw_reference_rmse_pa": 3.427007,
+            "smoothed_reference_rmse_pa": 2.973707,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.186,
+              "observed_drop_pa": 43.091571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69629019,
+            "raw_reference_rmse_pa": 2.375671,
+            "smoothed_reference_rmse_pa": 1.654157,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.786,
+              "observed_drop_pa": 41.091571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86680461,
+            "raw_reference_rmse_pa": 3.418028,
+            "smoothed_reference_rmse_pa": 2.962763,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.186,
+              "observed_drop_pa": 43.091571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69175085,
+            "raw_reference_rmse_pa": 2.362701,
+            "smoothed_reference_rmse_pa": 1.634401,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.786,
+              "observed_drop_pa": 41.091571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-06",
+          "instrument": "ACC-03",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.236,
+          "observed_drop_pa": 38.341571
+        },
+        "gate_set_ok": false,
+        "overlap_set_ok": true,
+        "eligible": false,
+        "severity_pa": 41.091571,
+        "max_severity_pa": 43.091571,
+        "blocked": "gate_not_met"
+      },
+      {
+        "instrument": "ACC-04",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86772716,
+            "raw_reference_rmse_pa": 3.427007,
+            "smoothed_reference_rmse_pa": 2.973707,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-07",
+              "instrument": "ACC-04",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.311,
+              "observed_drop_pa": 33.699714
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69629019,
+            "raw_reference_rmse_pa": 2.375671,
+            "smoothed_reference_rmse_pa": 1.654157,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-07",
+              "instrument": "ACC-04",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.311,
+              "observed_drop_pa": 33.699714
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86680461,
+            "raw_reference_rmse_pa": 3.418028,
+            "smoothed_reference_rmse_pa": 2.962763,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-07",
+              "instrument": "ACC-04",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.011,
+              "observed_drop_pa": 32.199714
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69175085,
+            "raw_reference_rmse_pa": 2.362701,
+            "smoothed_reference_rmse_pa": 1.634401,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-07",
+              "instrument": "ACC-04",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.011,
+              "observed_drop_pa": 32.199714
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-07",
+          "instrument": "ACC-04",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 7.461,
+          "observed_drop_pa": 34.449714
+        },
+        "gate_set_ok": false,
+        "overlap_set_ok": true,
+        "eligible": false,
+        "severity_pa": 32.199714,
+        "max_severity_pa": 33.699714,
+        "blocked": "gate_not_met"
+      },
+      {
+        "instrument": "ACC-06",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86772716,
+            "raw_reference_rmse_pa": 3.427007,
+            "smoothed_reference_rmse_pa": 2.973707,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.4091,
+              "observed_drop_pa": 43.346657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69629019,
+            "raw_reference_rmse_pa": 2.375671,
+            "smoothed_reference_rmse_pa": 1.654157,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.0091,
+              "observed_drop_pa": 41.346657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86680461,
+            "raw_reference_rmse_pa": 3.418028,
+            "smoothed_reference_rmse_pa": 2.962763,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.4091,
+              "observed_drop_pa": 43.346657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69175085,
+            "raw_reference_rmse_pa": 2.362701,
+            "smoothed_reference_rmse_pa": 1.634401,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.0091,
+              "observed_drop_pa": 41.346657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-12",
+          "instrument": "ACC-06",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.4591,
+          "observed_drop_pa": 38.596657
+        },
+        "gate_set_ok": false,
+        "overlap_set_ok": true,
+        "eligible": false,
+        "severity_pa": 41.346657,
+        "max_severity_pa": 43.346657,
+        "blocked": "gate_not_met"
+      },
+      {
+        "instrument": "ACC-07",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86772716,
+            "raw_reference_rmse_pa": 3.427007,
+            "smoothed_reference_rmse_pa": 2.973707,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-13",
+              "instrument": "ACC-07",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.2836,
+              "observed_drop_pa": 36.502371
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69629019,
+            "raw_reference_rmse_pa": 2.375671,
+            "smoothed_reference_rmse_pa": 1.654157,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-13",
+              "instrument": "ACC-07",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.2836,
+              "observed_drop_pa": 36.502371
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86680461,
+            "raw_reference_rmse_pa": 3.418028,
+            "smoothed_reference_rmse_pa": 2.962763,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-13",
+              "instrument": "ACC-07",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 6.9836,
+              "observed_drop_pa": 35.002371
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69175085,
+            "raw_reference_rmse_pa": 2.362701,
+            "smoothed_reference_rmse_pa": 1.634401,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-13",
+              "instrument": "ACC-07",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 6.9836,
+              "observed_drop_pa": 35.002371
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-13",
+          "instrument": "ACC-07",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 7.4336,
+          "observed_drop_pa": 37.252371
+        },
+        "gate_set_ok": false,
+        "overlap_set_ok": true,
+        "eligible": false,
+        "severity_pa": 35.002371,
+        "max_severity_pa": 36.502371,
+        "blocked": "gate_not_met"
+      },
+      {
+        "instrument": "ACC-08",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86772716,
+            "raw_reference_rmse_pa": 3.427007,
+            "smoothed_reference_rmse_pa": 2.973707,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-16",
+              "instrument": "ACC-08",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.4234,
+              "observed_drop_pa": 42.640772
+            },
+            "overlap_seconds": 0,
+            "overlap_ok": false
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69629019,
+            "raw_reference_rmse_pa": 2.375671,
+            "smoothed_reference_rmse_pa": 1.654157,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.1707,
+              "observed_drop_pa": 41.324629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86680461,
+            "raw_reference_rmse_pa": 3.418028,
+            "smoothed_reference_rmse_pa": 2.962763,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-16",
+              "instrument": "ACC-08",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.4234,
+              "observed_drop_pa": 42.640772
+            },
+            "overlap_seconds": 0,
+            "overlap_ok": false
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69175085,
+            "raw_reference_rmse_pa": 2.362701,
+            "smoothed_reference_rmse_pa": 1.634401,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-16",
+              "instrument": "ACC-08",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.0234,
+              "observed_drop_pa": 40.640772
+            },
+            "overlap_seconds": 0,
+            "overlap_ok": false
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-15",
+          "instrument": "ACC-08",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.3207,
+          "observed_drop_pa": 42.074629
+        },
+        "gate_set_ok": false,
+        "overlap_set_ok": false,
+        "eligible": false,
+        "severity_pa": 40.640772,
+        "max_severity_pa": 42.640772,
+        "blocked": "gate_not_met"
+      },
+      {
+        "instrument": "ACC-09",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86772716,
+            "raw_reference_rmse_pa": 3.427007,
+            "smoothed_reference_rmse_pa": 2.973707,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.6454,
+              "observed_drop_pa": 46.011143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69629019,
+            "raw_reference_rmse_pa": 2.375671,
+            "smoothed_reference_rmse_pa": 1.654157,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.2454,
+              "observed_drop_pa": 44.011143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.95
+            },
+            "reference_rmse_ratio": 0.86680461,
+            "raw_reference_rmse_pa": 3.418028,
+            "smoothed_reference_rmse_pa": 2.962763,
+            "gate_passed": false,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.6454,
+              "observed_drop_pa": 46.011143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.55
+            },
+            "reference_rmse_ratio": 0.69175085,
+            "raw_reference_rmse_pa": 2.362701,
+            "smoothed_reference_rmse_pa": 1.634401,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.2454,
+              "observed_drop_pa": 44.011143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-18",
+          "instrument": "ACC-09",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.6954,
+          "observed_drop_pa": 41.261143
+        },
+        "gate_set_ok": false,
+        "overlap_set_ok": true,
+        "eligible": false,
+        "severity_pa": 44.011143,
+        "max_severity_pa": 46.011143,
+        "blocked": "gate_not_met"
+      }
+    ],
+    "selections": {
+      "quiet_a:high,quiet_b:high": [],
+      "quiet_a:high,quiet_b:low": [],
+      "quiet_a:low,quiet_b:high": [],
+      "quiet_a:low,quiet_b:low": []
+    },
+    "new_orders": [],
+    "blocked_gate": [
+      "ACC-01",
+      "ACC-02",
+      "ACC-03",
+      "ACC-04",
+      "ACC-06",
+      "ACC-07",
+      "ACC-08",
+      "ACC-09"
+    ],
+    "blocked_overlap": [],
+    "blocked_selection": [],
+    "missing_segment": [],
+    "deferred": []
+  },
+  "good_plan": {
+    "capacity": 5,
+    "accepted_count": 1,
+    "slots": 4,
+    "threshold": 0.85,
+    "overlap_required": 2,
+    "slope_ranges": {
+      "quiet_a": [
+        -0.45,
+        -0.15
+      ],
+      "quiet_b": [
+        0.1,
+        0.35
+      ]
+    },
+    "corrections": [
+      {
+        "labels": [
+          "quiet_a:high,quiet_b:high"
+        ],
+        "slopes": {
+          "quiet_a": -0.15,
+          "quiet_b": 0.35
+        },
+        "reference_rmse_ratio": 0.56891197,
+        "gate_passed": true
+      },
+      {
+        "labels": [
+          "quiet_a:high,quiet_b:low"
+        ],
+        "slopes": {
+          "quiet_a": -0.15,
+          "quiet_b": 0.1
+        },
+        "reference_rmse_ratio": 0.55786175,
+        "gate_passed": true
+      },
+      {
+        "labels": [
+          "quiet_a:low,quiet_b:high"
+        ],
+        "slopes": {
+          "quiet_a": -0.45,
+          "quiet_b": 0.35
+        },
+        "reference_rmse_ratio": 0.5594949,
+        "gate_passed": true
+      },
+      {
+        "labels": [
+          "quiet_a:low,quiet_b:low"
+        ],
+        "slopes": {
+          "quiet_a": -0.45,
+          "quiet_b": 0.1
+        },
+        "reference_rmse_ratio": 0.54791959,
+        "gate_passed": true
+      }
+    ],
+    "gate_ok": true,
+    "assessments": [
+      {
+        "instrument": "ACC-01",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-01",
+              "instrument": "ACC-01",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.8052,
+              "observed_drop_pa": 36.3622
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-01",
+              "instrument": "ACC-01",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.8052,
+              "observed_drop_pa": 36.3622
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-01",
+              "instrument": "ACC-01",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.5052,
+              "observed_drop_pa": 34.8622
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-01",
+              "instrument": "ACC-01",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.5052,
+              "observed_drop_pa": 34.8622
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-01",
+          "instrument": "ACC-01",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 7.9552,
+          "observed_drop_pa": 37.1122
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 34.8622,
+        "max_severity_pa": 36.3622,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-02",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-04",
+              "instrument": "ACC-02",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.3902,
+              "observed_drop_pa": 43.418628
+            },
+            "overlap_seconds": 0,
+            "overlap_ok": false
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-03",
+              "instrument": "ACC-02",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.3658,
+              "observed_drop_pa": 42.404258
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-04",
+              "instrument": "ACC-02",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.3902,
+              "observed_drop_pa": 43.418628
+            },
+            "overlap_seconds": 0,
+            "overlap_ok": false
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-04",
+              "instrument": "ACC-02",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.1402,
+              "observed_drop_pa": 42.168628
+            },
+            "overlap_seconds": 0,
+            "overlap_ok": false
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-03",
+          "instrument": "ACC-02",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.5158,
+          "observed_drop_pa": 43.154258
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": false,
+        "eligible": false,
+        "severity_pa": 42.168628,
+        "max_severity_pa": 43.418628,
+        "blocked": "no_overlap"
+      },
+      {
+        "instrument": "ACC-03",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.586,
+              "observed_drop_pa": 40.091571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.336,
+              "observed_drop_pa": 38.841571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.586,
+              "observed_drop_pa": 40.091571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.336,
+              "observed_drop_pa": 38.841571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-06",
+          "instrument": "ACC-03",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.236,
+          "observed_drop_pa": 38.341571
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 38.841571,
+        "max_severity_pa": 40.091571,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-04",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-07",
+              "instrument": "ACC-04",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.311,
+              "observed_drop_pa": 33.699714
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-07",
+              "instrument": "ACC-04",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.311,
+              "observed_drop_pa": 33.699714
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-07",
+              "instrument": "ACC-04",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.011,
+              "observed_drop_pa": 32.199714
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-07",
+              "instrument": "ACC-04",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.011,
+              "observed_drop_pa": 32.199714
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-07",
+          "instrument": "ACC-04",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 7.461,
+          "observed_drop_pa": 34.449714
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 32.199714,
+        "max_severity_pa": 33.699714,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-06",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.8091,
+              "observed_drop_pa": 40.346657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.5591,
+              "observed_drop_pa": 39.096657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.8091,
+              "observed_drop_pa": 40.346657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.5591,
+              "observed_drop_pa": 39.096657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-12",
+          "instrument": "ACC-06",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.4591,
+          "observed_drop_pa": 38.596657
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 39.096657,
+        "max_severity_pa": 40.346657,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-07",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-13",
+              "instrument": "ACC-07",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.2836,
+              "observed_drop_pa": 36.502371
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-13",
+              "instrument": "ACC-07",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.2836,
+              "observed_drop_pa": 36.502371
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-13",
+              "instrument": "ACC-07",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 6.9836,
+              "observed_drop_pa": 35.002371
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-13",
+              "instrument": "ACC-07",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 6.9836,
+              "observed_drop_pa": 35.002371
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-13",
+          "instrument": "ACC-07",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 7.4336,
+          "observed_drop_pa": 37.252371
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 35.002371,
+        "max_severity_pa": 36.502371,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-08",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.1707,
+              "observed_drop_pa": 41.324629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.1707,
+              "observed_drop_pa": 41.324629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.8707,
+              "observed_drop_pa": 39.824629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.8707,
+              "observed_drop_pa": 39.824629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-15",
+          "instrument": "ACC-08",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.3207,
+          "observed_drop_pa": 42.074629
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 39.824629,
+        "max_severity_pa": 41.324629,
+        "blocked": null
+      },
+      {
+        "instrument": "ACC-09",
+        "benches": [
+          "quiet_a",
+          "quiet_b"
+        ],
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.0454,
+              "observed_drop_pa": 43.011143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.7954,
+              "observed_drop_pa": 41.761143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.0454,
+              "observed_drop_pa": 43.011143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.7954,
+              "observed_drop_pa": 41.761143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ],
+        "original_segment": {
+          "trace": "trace-18",
+          "instrument": "ACC-09",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.6954,
+          "observed_drop_pa": 41.261143
+        },
+        "gate_set_ok": true,
+        "overlap_set_ok": true,
+        "eligible": true,
+        "severity_pa": 41.761143,
+        "max_severity_pa": 43.011143,
+        "blocked": null
+      }
+    ],
+    "selections": {
+      "quiet_a:high,quiet_b:high": [
+        "ACC-09",
+        "ACC-08",
+        "ACC-06",
+        "ACC-03"
+      ],
+      "quiet_a:high,quiet_b:low": [
+        "ACC-09",
+        "ACC-08",
+        "ACC-06",
+        "ACC-03"
+      ],
+      "quiet_a:low,quiet_b:high": [
+        "ACC-09",
+        "ACC-06",
+        "ACC-03",
+        "ACC-08"
+      ],
+      "quiet_a:low,quiet_b:low": [
+        "ACC-09",
+        "ACC-08",
+        "ACC-06",
+        "ACC-03"
+      ]
+    },
+    "new_orders": [
+      {
+        "instrument": "ACC-09",
+        "segment": {
+          "trace": "trace-18",
+          "instrument": "ACC-09",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 9.0454,
+          "observed_drop_pa": 43.011143
+        },
+        "segment_correction": "quiet_a:high,quiet_b:high",
+        "severity_pa": 43.011143,
+        "original_segment": {
+          "trace": "trace-18",
+          "instrument": "ACC-09",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.6954,
+          "observed_drop_pa": 41.261143
+        },
+        "corrections": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.0454,
+              "observed_drop_pa": 43.011143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.7954,
+              "observed_drop_pa": 41.761143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 9.0454,
+              "observed_drop_pa": 43.011143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-18",
+              "instrument": "ACC-09",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.7954,
+              "observed_drop_pa": 41.761143
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ]
+      },
+      {
+        "instrument": "ACC-08",
+        "segment": {
+          "trace": "trace-15",
+          "instrument": "ACC-08",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.1707,
+          "observed_drop_pa": 41.324629
+        },
+        "segment_correction": "quiet_a:high,quiet_b:high",
+        "severity_pa": 41.324629,
+        "original_segment": {
+          "trace": "trace-15",
+          "instrument": "ACC-08",
+          "bench": "quiet_a",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.3207,
+          "observed_drop_pa": 42.074629
+        },
+        "corrections": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.1707,
+              "observed_drop_pa": 41.324629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.1707,
+              "observed_drop_pa": 41.324629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.8707,
+              "observed_drop_pa": 39.824629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-15",
+              "instrument": "ACC-08",
+              "bench": "quiet_a",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 7.8707,
+              "observed_drop_pa": 39.824629
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ]
+      },
+      {
+        "instrument": "ACC-06",
+        "segment": {
+          "trace": "trace-12",
+          "instrument": "ACC-06",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.8091,
+          "observed_drop_pa": 40.346657
+        },
+        "segment_correction": "quiet_a:high,quiet_b:high",
+        "severity_pa": 40.346657,
+        "original_segment": {
+          "trace": "trace-12",
+          "instrument": "ACC-06",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.4591,
+          "observed_drop_pa": 38.596657
+        },
+        "corrections": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.8091,
+              "observed_drop_pa": 40.346657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.5591,
+              "observed_drop_pa": 39.096657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.8091,
+              "observed_drop_pa": 40.346657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-12",
+              "instrument": "ACC-06",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.5591,
+              "observed_drop_pa": 39.096657
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ]
+      },
+      {
+        "instrument": "ACC-03",
+        "segment": {
+          "trace": "trace-06",
+          "instrument": "ACC-03",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.586,
+          "observed_drop_pa": 40.091571
+        },
+        "segment_correction": "quiet_a:high,quiet_b:high",
+        "severity_pa": 40.091571,
+        "original_segment": {
+          "trace": "trace-06",
+          "instrument": "ACC-03",
+          "bench": "quiet_b",
+          "start_s": 2,
+          "end_s": 7,
+          "peak_drop_pa_per_second": 8.236,
+          "observed_drop_pa": 38.341571
+        },
+        "corrections": [
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.56891197,
+            "raw_reference_rmse_pa": 2.074496,
+            "smoothed_reference_rmse_pa": 1.180206,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.586,
+              "observed_drop_pa": 40.091571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:high,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.15,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.55786175,
+            "raw_reference_rmse_pa": 2.057015,
+            "smoothed_reference_rmse_pa": 1.14753,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.336,
+              "observed_drop_pa": 38.841571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:high"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.35
+            },
+            "reference_rmse_ratio": 0.5594949,
+            "raw_reference_rmse_pa": 2.05963,
+            "smoothed_reference_rmse_pa": 1.152353,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.586,
+              "observed_drop_pa": 40.091571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          },
+          {
+            "labels": [
+              "quiet_a:low,quiet_b:low"
+            ],
+            "slopes": {
+              "quiet_a": -0.45,
+              "quiet_b": 0.1
+            },
+            "reference_rmse_ratio": 0.54791959,
+            "raw_reference_rmse_pa": 2.042022,
+            "smoothed_reference_rmse_pa": 1.118864,
+            "gate_passed": true,
+            "worst_segment": {
+              "trace": "trace-06",
+              "instrument": "ACC-03",
+              "bench": "quiet_b",
+              "start_s": 2,
+              "end_s": 7,
+              "peak_drop_pa_per_second": 8.336,
+              "observed_drop_pa": 38.841571
+            },
+            "overlap_seconds": 6,
+            "overlap_ok": true
+          }
+        ]
+      }
+    ],
+    "blocked_gate": [],
+    "blocked_overlap": [
+      "ACC-02"
+    ],
+    "blocked_selection": [
+      "ACC-01",
+      "ACC-04",
+      "ACC-07"
+    ],
+    "missing_segment": [],
+    "deferred": [
+      "ACC-01",
+      "ACC-04",
+      "ACC-07"
+    ]
+  }
+}

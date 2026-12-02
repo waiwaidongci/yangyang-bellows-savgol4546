@@ -21,9 +21,12 @@ def seed():
             if users.by_username(conn, role.value) is None:
                 users.insert(conn, role.value, role.value, password_digest(settings.demo_password))
         datasets.insert(conn, SAMPLE_FILE, checksum, rows, None)
-        return conn.execute(
+        counts = conn.execute(
             "SELECT (SELECT count(*) FROM users) AS users, (SELECT count(*) FROM datasets) AS datasets"
         ).fetchone()
+    from scripts.seed_drift_shift import seed_drift_shift
+    counts["drift_shift"] = seed_drift_shift()
+    return counts
 
 
 if __name__ == "__main__":
